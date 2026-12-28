@@ -10,14 +10,16 @@ Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card coll
 
 https://github.com/user-attachments/assets/e98302ea-c2c3-4d4a-a607-1c47bad7ee95
 
-## 🆕 New in version 1.3
+## 🆕 New in version 1.4
 
-A single-player game. No multiplayer. No other players. **Until now.**
+**Rip. Flip. Collect. Now in full 3D.**
 
-- **WhatNut Online**: sell your cards to real players, and buy the ones you're missing.
-- **Your profile**: pick your own name and one of 20 avatars.
-- **Top sellers**: a leaderboard for the week and for all time.
-- **PS4 and PS5 controllers fixed**: they now work directly in WhatNut, when opening packs and in the binder.
+- **New pack openings**: packs tear open and cards flip in real 3D, with new lighting, reflections and lettering, and more suspense for the rare ones.
+- **New binder**: a real 3D album. Turn the pages, take a card out of its pocket, look at it up close and flip it to see the back of its set.
+- **Sorting by edition**: when you sell on WhatNut Online, pick an edition first and find your card faster.
+- **SFX volume**: sound effects are much softer, and you choose how loud they are. Press Y in the binder: Normal, Soft, Very soft or Off.
+- **Xbox 360 controllers**: now supported in WhatNut, when opening packs and in the binder.
+- **White cards fixed**: for some players on recent VISE versions with frame generation, cards were white or invisible. They now show up properly, with no setting to change.
 
 ## 🛒 Buy boosters
 
@@ -27,9 +29,9 @@ Walk into any pawn shop, lock on to the clerk and buy a pack for **$20**. Up to 
 
 ## ✨ Rip them open
 
-![Rip them open: 5 cards per pack](images/2-open.jpg)
+![Rip them open: 5 cards per pack, now in full 3D](images/2-open.jpg)
 
-Tear the pack open with its own animation and music, then flip your **5 cards** one by one. Some are rarer than others... good luck.
+Tear the pack open in **full 3D**, then flip your **5 cards** one by one. Some are rarer than others... good luck.
 
 <details>
 <summary><b>See the drop rates</b></summary>
@@ -60,8 +62,15 @@ Any card can also be replaced by one from a special set:
 
 **556 cards across 25 sets**, including 6 original editions: *Urban Legends*, *A Better Paradise*, *Consume!*, *Leonida Unfiltered*, *Midnight Motors* and *B&W Wasted*. And a few **Legendaries**, if you're lucky.
 
-- **Your own binder**: browse your collection set by set and see what you're still missing.
-- **In-game collection**: every card you pull is also added to your safehouse collection.
+Every card you pull is also added to your in-game safehouse collection.
+
+## 📖 Your binder
+
+![Turn the pages: a real album for all 556 cards](images/6-binder.jpg)
+
+Open your album and turn the pages, set by set. Empty pockets show what you're still missing.
+
+Take a card out of its pocket to look at it up close, then flip it to see its back.
 
 ## 📱 WhatNut, your card trading app
 
@@ -84,7 +93,7 @@ Put a card up for sale in your solo game. A real player buys it in *theirs*. You
 Open WhatNut on your in-game phone, go to the **Online** tab and join the market.
 
 - **Buy**: the price is taken from your BuckMe and the card joins your collection.
-- **Sell**: pick a card and set your price. It leaves your collection, and you can take it back until someone buys it.
+- **Sell**: pick an edition, then a card, and set your price. It leaves your collection, and you can take it back until someone buys it.
 - **Collect**: once it's sold, get your money in *My sales*. BuckMe needs enough room for the full amount; if it's full, your money waits for you.
 - **Fair play**: 10 sales and 10 purchases a day, 1 Legendary for sale a day, and a highest price for each card. Two players on the same internet connection can't trade with each other.
 - **Save your game** after collecting money or taking a card back. Reloading an older save would lose it.
@@ -123,8 +132,10 @@ Online is optional: everything else works without it.
 | Pack: show all cards | Y | Space |
 | Pack: close | A or B | Enter or Esc |
 | Binder: change set | LB / RB | Q / E |
-| Binder: change page | Left / Right | Left / Right |
-| Binder: close | B | Esc |
+| Binder: choose a card | Left stick or D-pad | Arrows |
+| Binder: take out a card, flip it | A | Enter |
+| Binder: SFX volume | Y | V |
+| Binder: put the card back, close | B | Esc |
 | WhatNut: open | WhatNut icon on the in-game phone | same |
 | WhatNut: move, select, back | D-pad, A, B | Arrows, Enter, Esc |
 | WhatNut: change tab | LB / RB | Q / E |
@@ -139,6 +150,13 @@ Delete `plugins\tcg-cards.asi`, `plugins\tcg-market.asi`, `plugins\tcg-market.in
 
 <details>
 <summary><b>Previous versions</b></summary>
+
+### Version 1.3
+
+- **WhatNut Online**: sell your cards to real players, and buy the ones you're missing.
+- **Your profile**: pick your own name and one of 20 avatars.
+- **Top sellers**: a leaderboard for the week and for all time.
+- **PS4 and PS5 controllers fixed**: they now work directly in WhatNut, when opening packs and in the binder.
 
 ### Version 1.2.1
 
