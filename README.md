@@ -10,6 +10,17 @@ Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card coll
 
 https://github.com/user-attachments/assets/e98302ea-c2c3-4d4a-a607-1c47bad7ee95
 
+## 🛠️ New in version 1.4.1: WhatNut fixes
+
+If WhatNut wouldn't open, or wouldn't let you sell, this update is for you.
+
+- **Sales stuck on "The game is not ready yet"**: fixed. The mod no longer waits for the game before you can sell. Just give it about 30 seconds after loading your save.
+- **"Leonida TCG plugin 2.28 is missing"**: fixed for players with a lot of mods. The mod now takes 2 VISE event slots instead of 32, which also leaves more room for your other mods.
+- **"Phone screen not found"**: fixed. WhatNut could refuse to open for a whole game session. If something goes wrong, it now tries again each time you open the app.
+- **Sales right after loading a save**: a sale could show an error, then go through later. It is now refused right away, and your card stays in your collection. Try again a few seconds later.
+- **Some cards not set up**: fixed. Two parts of the mod could mix up their messages when the game started.
+- **Clearer messages**: WhatNut now tells you which plugin is not running, or if your game version is not supported.
+
 ## 🆕 New in version 1.4
 
 **Rip. Flip. Collect. Now in full 3D.**
