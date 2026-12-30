@@ -10,6 +10,10 @@ Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card coll
 
 https://github.com/user-attachments/assets/e98302ea-c2c3-4d4a-a607-1c47bad7ee95
 
+## 🔧 New in version 1.4.2: controls fix
+
+On some launchers, controllers and keyboards could do nothing in WhatNut, and buttons could act on the game behind it. The controls now work there too. If yours already work, nothing changes.
+
 ## 🛠️ New in version 1.4.1: WhatNut fixes
 
 If WhatNut wouldn't open, or wouldn't let you sell, this update is for you.
